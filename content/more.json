@@ -1,0 +1,31 @@
+{
+ "index": {"title": "More stories", "text": "Read the newest stories on these websites.", "links": [
+  ["TechCrunch", "New technology and companies", "https://techcrunch.com/latest/"],
+  ["ScienceDaily", "New science, health and nature", "https://www.sciencedaily.com/"],
+  ["NASA", "Space news", "https://www.nasa.gov/news/"],
+  ["Phys.org", "All kinds of science", "https://phys.org/"],
+  ["The Hacker News", "Internet safety", "https://thehackernews.com/"],
+  ["IEEE Spectrum", "Robots, chips and engineering", "https://spectrum.ieee.org/"]]},
+ "week": {"title": "More stories from this week", "text": "Find more of this week's news on these websites.", "links": [
+  ["ScienceDaily", "Science and health", "https://www.sciencedaily.com/"],
+  ["TechCrunch", "New technology and companies", "https://techcrunch.com/latest/"],
+  ["Tech Xplore", "Inventions and computers", "https://techxplore.com/"],
+  ["Phys.org", "All kinds of science", "https://phys.org/"],
+  ["MIT News", "Research from a top university", "https://news.mit.edu/"],
+  ["MIT Technology Review", "Longer stories about technology", "https://www.technologyreview.com/"]]},
+ "year": {"title": "More about this year", "text": "See more big moments and plans on these websites.", "links": [
+  ["Wikipedia: {year} in science", "The year in science, by date", "https://en.wikipedia.org/wiki/{year}_in_science"],
+  ["The Planetary Society", "Space events, past and coming", "https://www.planetary.org/articles"],
+  ["NASA missions", "Every NASA mission", "https://www.nasa.gov/missions/"]]},
+ "decade": {"title": "More about this decade", "text": "Learn more about recent discoveries on these websites.", "links": [
+  ["Nobel Prize", "Winners and what they found", "https://www.nobelprize.org/prizes/"],
+  ["Our World in Data", "Charts that show how technology changes life", "https://ourworldindata.org/technological-change"],
+  ["NASA missions", "Past, present and future missions", "https://www.nasa.gov/missions/"]]},
+ "century": {"title": "More about this century", "text": "Explore a longer history on these websites.", "links": [
+  ["Computer History Museum", "Computers since the 1930s", "https://www.computerhistory.org/timeline/"],
+  ["Wikipedia: inventions", "Inventions from the Stone Age to now", "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions"],
+  ["Nobel Prize", "Winners and what they found", "https://www.nobelprize.org/prizes/"]]},
+ "words": {"title": "More easy explanations", "text": "These websites also explain science in simple words.", "links": [
+  ["Simple English Wikipedia", "Short pages in easy English", "https://simple.wikipedia.org/wiki/Science"],
+  ["NASA Space Place", "Space for young readers", "https://spaceplace.nasa.gov/"]]}
+}

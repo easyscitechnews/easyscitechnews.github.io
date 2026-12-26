@@ -1,0 +1,19 @@
+[
+ {"name":"NASA","feed":"https://www.nasa.gov/news-release/feed/","topic":"Space"},
+ {"name":"ESA","feed":"https://www.esa.int/rssfeed/Our_Activities/Space_Science","topic":"Space"},
+ {"name":"MIT News","feed":"https://news.mit.edu/rss/feed","topic":"Science"},
+ {"name":"Phys.org","feed":"https://phys.org/rss-feed/","topic":"Science"},
+ {"name":"Tech Xplore","feed":"https://techxplore.com/rss-feed/","topic":"Technology"},
+ {"name":"IEEE Spectrum","feed":"https://spectrum.ieee.org/feeds/feed.rss","topic":"Technology"},
+ {"name":"MIT Technology Review","feed":"https://www.technologyreview.com/feed/","topic":"Technology"},
+ {"name":"ScienceDaily","feed":"https://www.sciencedaily.com/rss/top/technology.xml","topic":"Technology"},
+ {"name":"ScienceDaily","feed":"https://www.sciencedaily.com/rss/top/health.xml","topic":"Health"},
+ {"name":"ScienceDaily","feed":"https://www.sciencedaily.com/rss/top/environment.xml","topic":"Science"},
+ {"name":"ScienceDaily","feed":"https://www.sciencedaily.com/rss/top/science.xml","topic":"Science"},
+ {"name":"ScienceDaily","feed":"https://www.sciencedaily.com/rss/space_time.xml","topic":"Space"},
+ {"name":"TechCrunch","feed":"https://techcrunch.com/feed/","topic":"Technology"},
+ {"name":"TechCrunch","feed":"https://techcrunch.com/category/artificial-intelligence/feed/","topic":"AI","fixed":true},
+ {"name":"TechCrunch","feed":"https://techcrunch.com/category/climate/feed/","topic":"Climate and energy","fixed":true},
+ {"name":"TechCrunch","feed":"https://techcrunch.com/category/security/feed/","topic":"Internet and security","fixed":true},
+ {"name":"The Hacker News","feed":"https://feeds.feedburner.com/TheHackersNews","topic":"Internet and security","fixed":true}
+]

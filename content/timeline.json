@@ -1,0 +1,504 @@
+[
+ {
+  "date": "2026-01-28",
+  "label": "28 Jan 2026",
+  "level": 1,
+  "title": "AI learns to read DNA changes",
+  "text": "Google DeepMind published AlphaGenome. It predicts what small changes in DNA may do.",
+  "url": "https://en.wikipedia.org/wiki/2026_in_science",
+  "topic": "AI"
+ },
+ {
+  "date": "2026-03-06",
+  "label": "6 Mar 2026",
+  "level": 1,
+  "title": "A nearby planet that may be mild",
+  "text": "Astronomers reported GJ 887 d, a world bigger than Earth, about 10.7 light-years away. Its distance from its star may allow liquid water.",
+  "url": "https://en.wikipedia.org/wiki/2026_in_science",
+  "topic": "Space"
+ },
+ {
+  "date": "2026-04-01",
+  "label": "1 Apr 2026",
+  "level": 3,
+  "title": "People fly around the Moon again",
+  "text": "NASA launched Artemis II. It was the first crew to go beyond low Earth orbit since 1972.",
+  "url": "https://en.wikipedia.org/wiki/Artemis_II",
+  "topic": "Space"
+ },
+ {
+  "date": "2026-08-12",
+  "label": "12 Aug 2026",
+  "level": 1,
+  "title": "Total solar eclipse",
+  "text": "The Moon covered the Sun over Greenland, Iceland and Spain.",
+  "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_12,_2026",
+  "topic": "Space"
+ },
+ {
+  "date": "2026-08-26",
+  "label": "26 Aug 2026",
+  "level": 2,
+  "title": "New medicine for pancreatic cancer",
+  "text": "The US approved daraxonrasib. In a large trial it nearly doubled typical survival time for people who had already been treated.",
+  "url": "https://en.wikipedia.org/wiki/2026_in_science",
+  "topic": "Health"
+ },
+ {
+  "date": "2026-08-30",
+  "label": "30 Aug 2026",
+  "level": 2,
+  "title": "Roman Space Telescope launches",
+  "text": "NASA sent up a telescope with a very wide view, to study planets and dark energy.",
+  "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope",
+  "topic": "Space"
+ },
+ {
+  "date": "2016-12-31",
+  "label": "2016",
+  "level": 2,
+  "title": "A computer beats a Go champion",
+  "text": "AlphaGo beat Lee Sedol at Go, a board game many thought was too hard for computers.",
+  "url": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+  "topic": "AI"
+ },
+ {
+  "date": "2017-06-12",
+  "label": "2017",
+  "level": 2,
+  "title": "The idea behind today's AI",
+  "text": "Google researchers described the \"transformer\". Most chatbots now use this design.",
+  "url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+  "topic": "AI"
+ },
+ {
+  "date": "2019-04-10",
+  "label": "2019",
+  "level": 2,
+  "title": "First picture of a black hole",
+  "text": "Telescopes around the world worked together to show the black hole in galaxy M87.",
+  "url": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope",
+  "topic": "Space"
+ },
+ {
+  "date": "2020-12-02",
+  "label": "2020",
+  "level": 3,
+  "title": "mRNA vaccines arrive",
+  "text": "A new kind of vaccine was approved for emergency use against COVID-19 in less than a year.",
+  "url": "https://en.wikipedia.org/wiki/MRNA_vaccine",
+  "topic": "Health"
+ },
+ {
+  "date": "2021-12-25",
+  "label": "2021",
+  "level": 2,
+  "title": "Webb telescope launches",
+  "text": "The James Webb Space Telescope began its trip to see very old, faint light.",
+  "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+  "topic": "Space"
+ },
+ {
+  "date": "2022-11-30",
+  "label": "2022",
+  "level": 3,
+  "title": "ChatGPT opens to everyone",
+  "text": "Millions of people tried an AI chatbot for the first time.",
+  "url": "https://en.wikipedia.org/wiki/ChatGPT",
+  "topic": "AI"
+ },
+ {
+  "date": "2022-12-05",
+  "label": "2022",
+  "level": 2,
+  "title": "A fusion milestone",
+  "text": "A US lab got more energy from a fusion reaction than its lasers put into the fuel.",
+  "url": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+  "topic": "Climate and energy"
+ },
+ {
+  "date": "2023-08-23",
+  "label": "2023",
+  "level": 2,
+  "title": "India lands near the Moon's south pole",
+  "text": "Chandrayaan-3 made a soft landing in an area no lander had reached before.",
+  "url": "https://en.wikipedia.org/wiki/Chandrayaan-3",
+  "topic": "Space"
+ },
+ {
+  "date": "2023-11-16",
+  "label": "2023",
+  "level": 2,
+  "title": "First CRISPR treatment approved",
+  "text": "The UK approved Casgevy, which edits a patient's own cells to treat blood disorders.",
+  "url": "https://en.wikipedia.org/wiki/Exagamglogene_autotemcel",
+  "topic": "Health"
+ },
+ {
+  "date": "2024-10-09",
+  "label": "2024",
+  "level": 2,
+  "title": "Nobel Prize for protein work with AI",
+  "text": "Half of the chemistry prize went to the people behind the AlphaFold AI. The other half went to protein designer David Baker.",
+  "url": "https://en.wikipedia.org/wiki/AlphaFold",
+  "topic": "AI"
+ },
+ {
+  "date": "2025-06-23",
+  "label": "2025",
+  "level": 2,
+  "title": "Rubin Observatory shows its first images",
+  "text": "This telescope in Chile will film the southern sky again and again for ten years.",
+  "url": "https://en.wikipedia.org/wiki/Vera_C._Rubin_Observatory",
+  "topic": "Space"
+ },
+ {
+  "date": "1927-09-07",
+  "label": "1927",
+  "level": 3,
+  "title": "First fully electronic TV picture",
+  "text": "Philo Farnsworth sent an image with an all-electronic system.",
+  "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth",
+  "topic": "Technology"
+ },
+ {
+  "date": "1928-09-28",
+  "label": "1928",
+  "level": 3,
+  "title": "Penicillin is discovered",
+  "text": "Alexander Fleming saw a mould kill bacteria. This led to modern antibiotics.",
+  "url": "https://en.wikipedia.org/wiki/Penicillin",
+  "topic": "Health"
+ },
+ {
+  "date": "1938-12-17",
+  "label": "1938",
+  "level": 3,
+  "title": "The atom is split",
+  "text": "Nuclear fission was discovered. It led to nuclear power and nuclear weapons.",
+  "url": "https://en.wikipedia.org/wiki/Nuclear_fission",
+  "topic": "Science"
+ },
+ {
+  "date": "1947-12-23",
+  "label": "1947",
+  "level": 3,
+  "title": "The transistor",
+  "text": "This tiny switch made small, cheap electronics possible.",
+  "url": "https://en.wikipedia.org/wiki/Transistor",
+  "topic": "Technology"
+ },
+ {
+  "date": "1953-04-25",
+  "label": "1953",
+  "level": 3,
+  "title": "The shape of DNA",
+  "text": "Scientists showed that DNA looks like a twisted ladder.",
+  "url": "https://en.wikipedia.org/wiki/DNA",
+  "topic": "Health"
+ },
+ {
+  "date": "1957-10-04",
+  "label": "1957",
+  "level": 3,
+  "title": "Sputnik, the first satellite",
+  "text": "The Soviet Union put the first human-made object in orbit around Earth.",
+  "url": "https://en.wikipedia.org/wiki/Sputnik_1",
+  "topic": "Space"
+ },
+ {
+  "date": "1961-04-12",
+  "label": "1961",
+  "level": 3,
+  "title": "First human in space",
+  "text": "Yuri Gagarin went once around Earth in 108 minutes.",
+  "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+  "topic": "Space"
+ },
+ {
+  "date": "1969-07-20",
+  "label": "1969",
+  "level": 3,
+  "title": "People walk on the Moon",
+  "text": "Neil Armstrong and Buzz Aldrin landed with Apollo 11.",
+  "url": "https://en.wikipedia.org/wiki/Apollo_11",
+  "topic": "Space"
+ },
+ {
+  "date": "1969-10-29",
+  "label": "1969",
+  "level": 3,
+  "title": "The internet's first message",
+  "text": "Two computers in California spoke over ARPANET, the network that led to the internet.",
+  "url": "https://en.wikipedia.org/wiki/ARPANET",
+  "topic": "Internet and security"
+ },
+ {
+  "date": "1971-11-15",
+  "label": "1971",
+  "level": 3,
+  "title": "A computer brain on one chip",
+  "text": "Intel sold the 4004, an early microprocessor.",
+  "url": "https://en.wikipedia.org/wiki/Intel_4004",
+  "topic": "Technology"
+ },
+ {
+  "date": "1973-04-03",
+  "label": "1973",
+  "level": 3,
+  "title": "First handheld mobile call",
+  "text": "Martin Cooper of Motorola made a call while walking in New York.",
+  "url": "https://en.wikipedia.org/wiki/Motorola_DynaTAC",
+  "topic": "Technology"
+ },
+ {
+  "date": "1980-05-08",
+  "label": "1980",
+  "level": 3,
+  "title": "Smallpox is gone",
+  "text": "The world ended a deadly disease with vaccines.",
+  "url": "https://en.wikipedia.org/wiki/Smallpox",
+  "topic": "Health"
+ },
+ {
+  "date": "1989-03-12",
+  "label": "1989",
+  "level": 3,
+  "title": "The idea for the World Wide Web",
+  "text": "Tim Berners-Lee proposed a system of linked pages.",
+  "url": "https://en.wikipedia.org/wiki/World_Wide_Web",
+  "topic": "Internet and security"
+ },
+ {
+  "date": "1996-07-05",
+  "label": "1996",
+  "level": 3,
+  "title": "Dolly the sheep",
+  "text": "Dolly was the first mammal cloned from an adult body cell.",
+  "url": "https://en.wikipedia.org/wiki/Dolly_(sheep)",
+  "topic": "Science"
+ },
+ {
+  "date": "2003-04-14",
+  "label": "2003",
+  "level": 3,
+  "title": "The human genome project ends",
+  "text": "Scientists had read most of the human DNA code.",
+  "url": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+  "topic": "Health"
+ },
+ {
+  "date": "2007-01-09",
+  "label": "2007",
+  "level": 3,
+  "title": "The iPhone is shown",
+  "text": "Touchscreen smartphones soon became normal.",
+  "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+  "topic": "Technology"
+ },
+ {
+  "date": "2012-07-04",
+  "label": "2012",
+  "level": 3,
+  "title": "The Higgs boson is found",
+  "text": "CERN found a particle that helps explain why things have mass.",
+  "url": "https://en.wikipedia.org/wiki/Higgs_boson",
+  "topic": "Science"
+ },
+ {
+  "date": "2015-09-14",
+  "label": "2015",
+  "level": 3,
+  "title": "First gravitational waves",
+  "text": "LIGO felt tiny ripples in space from two black holes joining.",
+  "url": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves",
+  "topic": "Space"
+ },
+ {
+  "date": "2027-01-01",
+  "label": "1 Jan 2027",
+  "level": 1,
+  "future": true,
+  "sure": "Planned",
+  "title": "Roman telescope starts its main work",
+  "text": "It will begin regular surveys of the sky.",
+  "url": "https://www.planetary.org/articles/calendar-of-space-events-2027",
+  "topic": "Space"
+ },
+ {
+  "date": "2027-02-06",
+  "label": "6 Feb 2027",
+  "level": 1,
+  "future": true,
+  "sure": "Certain",
+  "title": "\"Ring of fire\" solar eclipse",
+  "text": "The Moon will leave a bright ring of Sun, seen best from South America and parts of West Africa.",
+  "url": "https://www.planetary.org/articles/calendar-of-space-events-2027",
+  "topic": "Space"
+ },
+ {
+  "date": "2027-08-02",
+  "label": "2 Aug 2027",
+  "level": 2,
+  "future": true,
+  "sure": "Certain",
+  "title": "A very long total solar eclipse",
+  "text": "More than 6 minutes of darkness in some places, across southern Spain, North Africa and the Middle East.",
+  "url": "https://www.planetary.org/articles/calendar-of-space-events-2027",
+  "topic": "Space"
+ },
+ {
+  "date": "2027-11-30",
+  "label": "Nov 2027",
+  "level": 1,
+  "future": true,
+  "sure": "Planned",
+  "title": "Asteroid pieces come to Earth",
+  "text": "China's Tianwen-2 aims to bring back samples from the asteroid Kamo'oalewa.",
+  "url": "https://www.planetary.org/articles/calendar-of-space-events-2027",
+  "topic": "Space"
+ },
+ {
+  "date": "2027-12-20",
+  "label": "Late 2027",
+  "level": 1,
+  "future": true,
+  "sure": "Planned",
+  "title": "Artemis III test flight",
+  "text": "Astronauts will practise joining Orion with Moon landers, close to Earth.",
+  "url": "https://www.nasa.gov/humans-in-space/artemis/",
+  "topic": "Space"
+ },
+ {
+  "date": "2028-12-31",
+  "label": "2028",
+  "level": 3,
+  "future": true,
+  "sure": "Planned",
+  "title": "People land on the Moon again",
+  "text": "NASA aims for its first Artemis landing, on Artemis IV. Dates like this often move.",
+  "url": "https://www.nasa.gov/humans-in-space/artemis/",
+  "topic": "Space"
+ },
+ {
+  "date": "2029-04-13",
+  "label": "13 Apr 2029",
+  "level": 2,
+  "future": true,
+  "sure": "Certain",
+  "title": "Asteroid Apophis passes close",
+  "text": "It will come closer than some satellites. It will not hit Earth.",
+  "url": "https://en.wikipedia.org/wiki/99942_Apophis",
+  "topic": "Space"
+ },
+ {
+  "date": "2030-04-30",
+  "label": "Apr 2030",
+  "level": 2,
+  "future": true,
+  "sure": "Planned",
+  "title": "Europa Clipper reaches Jupiter",
+  "text": "It will study an icy moon that may hide an ocean.",
+  "url": "https://en.wikipedia.org/wiki/Europa_Clipper",
+  "topic": "Space"
+ },
+ {
+  "date": "2030-12-31",
+  "label": "By 2030",
+  "level": 2,
+  "future": true,
+  "sure": "Planned",
+  "title": "China's first crew on the Moon",
+  "text": "China has said it wants to land people there by 2030.",
+  "url": "https://en.wikipedia.org/wiki/Chinese_Lunar_Exploration_Program",
+  "topic": "Space"
+ },
+ {
+  "date": "2034-12-31",
+  "label": "2034",
+  "level": 2,
+  "future": true,
+  "sure": "Planned",
+  "title": "A flying robot on Titan",
+  "text": "NASA's Dragonfly should reach Saturn's largest moon after a 2028 launch.",
+  "url": "https://en.wikipedia.org/wiki/Dragonfly_(Titan_space_probe)",
+  "topic": "Space"
+ },
+ {
+  "date": "2035-12-31",
+  "label": "By 2035",
+  "level": 2,
+  "future": true,
+  "sure": "Planned",
+  "title": "New secret codes for the quantum age",
+  "text": "The US government aims to move to codes that quantum computers cannot easily break.",
+  "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
+  "topic": "Internet and security"
+ },
+ {
+  "date": "2038-01-19",
+  "label": "19 Jan 2038",
+  "level": 3,
+  "future": true,
+  "sure": "Certain",
+  "title": "Old computer clocks run out",
+  "text": "Some old systems count time in a way that ends on this day. They must be updated before then.",
+  "url": "https://en.wikipedia.org/wiki/Year_2038_problem",
+  "topic": "Technology"
+ },
+ {
+  "date": "2045-12-31",
+  "label": "2045",
+  "level": 3,
+  "future": true,
+  "sure": "One person's guess",
+  "title": "AI passes all human thinking?",
+  "text": "Writer Ray Kurzweil predicts this \"singularity\" for 2045. Many experts disagree.",
+  "url": "https://en.wikipedia.org/wiki/Technological_singularity",
+  "topic": "AI"
+ },
+ {
+  "date": "2050-12-31",
+  "label": "Around 2050",
+  "level": 3,
+  "future": true,
+  "sure": "Goal",
+  "title": "Net zero carbon",
+  "text": "To keep warming near 1.5 °C, UN climate scientists say CO2 pollution must reach net zero around this time.",
+  "url": "https://en.wikipedia.org/wiki/Net-zero_emissions",
+  "topic": "Climate and energy"
+ },
+ {
+  "date": "2061-07-28",
+  "label": "Jul 2061",
+  "level": 3,
+  "future": true,
+  "sure": "Certain",
+  "title": "Halley's Comet comes back",
+  "text": "Its last visit was in 1986. It returns about every 76 years.",
+  "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+  "topic": "Space"
+ },
+ {
+  "date": "2085-12-31",
+  "label": "Mid-2080s",
+  "level": 3,
+  "future": true,
+  "sure": "Estimate",
+  "title": "World population reaches its highest point",
+  "text": "The UN expects about 10.3 billion people, then a slow fall.",
+  "url": "https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/",
+  "topic": "Science"
+ },
+ {
+  "date": "2100-12-31",
+  "label": "By 2100",
+  "level": 3,
+  "future": true,
+  "sure": "Estimate",
+  "title": "Higher seas",
+  "text": "UN climate scientists expect seas about 0.3 to 1 metre higher than around the year 2000. It depends on how much we pollute.",
+  "url": "https://en.wikipedia.org/wiki/Sea_level_rise",
+  "topic": "Climate and energy"
+ }
+]
