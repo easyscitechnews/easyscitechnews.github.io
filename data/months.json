@@ -111,6 +111,15 @@
    "heat": 2
   },
   {
+   "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "date": "2026-12-27T15:00:00+00:00",
+   "note": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a…",
+   "topic": "Health",
+   "heat": 1
+  },
+  {
    "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
    "source": "NASA",
@@ -120,12 +129,12 @@
    "heat": 1
   },
   {
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "source": "TechCrunch",
-   "date": "2026-12-26T21:30:32+00:00",
-   "note": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five…",
-   "topic": "Internet and security",
+   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "link": "https://spectrum.ieee.org/analog-ai-chips",
+   "source": "IEEE Spectrum",
+   "date": "2026-12-26T15:00:02+00:00",
+   "note": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these…",
+   "topic": "AI",
    "heat": 1
   },
   {
@@ -135,15 +144,6 @@
    "date": "2026-12-26T08:47:44+00:00",
    "note": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of…",
    "topic": "Internet and security",
-   "heat": 1
-  },
-  {
-   "title": "Tiny trackers are unlocking the lives of insects",
-   "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-   "source": "MIT Technology Review",
-   "date": "2026-12-25T10:00:00+00:00",
-   "note": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up…",
-   "topic": "Technology",
    "heat": 1
   }
  ]
