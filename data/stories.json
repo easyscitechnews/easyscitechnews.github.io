@@ -1,5 +1,68 @@
 [
  {
+  "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+  "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+  "source": "TechCrunch",
+  "date": "2026-12-27T17:18:49+00:00",
+  "note": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "source": "TechCrunch",
+  "date": "2026-12-27T17:00:00+00:00",
+  "note": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-27T16:03:59+00:00",
+  "note": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+  "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+  "source": "TechCrunch",
+  "date": "2026-12-27T16:00:00+00:00",
+  "note": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "The mummy’s curse may be real, but it’s not supernatural",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-27T15:58:36+00:00",
+  "note": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-27T15:36:54+00:00",
+  "note": "Ancient tombs discovered in southern Spain reveal that massive communal burial monuments remained in use far longer than previously understood. Researchers suspect these structures may have even been…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "The Moon may be hiding 100 million years of exploding stars",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-27T15:12:28+00:00",
+  "note": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
   "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
   "link": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
   "source": "Phys.org",
@@ -18,12 +81,39 @@
   "heat": 1
  },
  {
+  "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-27T11:04:16+00:00",
+  "note": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
   "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
   "source": "NASA",
   "date": "2026-12-27T05:05:00+00:00",
   "note": "",
   "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "Blocking just one protein supercharges the immune system against cancer",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-27T01:41:20+00:00",
+  "note": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "Autism’s many genetic causes may share a surprising biological connection",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-27T00:46:06+00:00",
+  "note": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be…",
+  "topic": "Health",
   "heat": 1
  },
  {
@@ -3281,7 +3371,7 @@
   "source": "ScienceDaily",
   "date": "2026-12-13T05:47:39+00:00",
   "note": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and…",
-  "topic": "Science",
+  "topic": "Health",
   "heat": 1
  },
  {
