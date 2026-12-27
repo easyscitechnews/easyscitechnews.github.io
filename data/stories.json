@@ -1,5 +1,32 @@
 [
  {
+  "title": "Elizabeth Holmes has a new legal team",
+  "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+  "source": "TechCrunch",
+  "date": "2026-12-27T20:46:37+00:00",
+  "note": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+  "link": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+  "source": "Phys.org",
+  "date": "2026-12-27T20:20:01+00:00",
+  "note": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "source": "TechCrunch",
+  "date": "2026-12-27T19:32:22+00:00",
+  "note": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
   "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
   "source": "TechCrunch",
