@@ -111,6 +111,24 @@
    "heat": 2
   },
   {
+   "title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "date": "2026-12-28T21:27:00+00:00",
+   "note": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "topic": "AI",
+   "heat": 1
+  },
+  {
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "source": "NASA",
+   "date": "2026-12-28T20:58:44+00:00",
+   "note": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration…",
+   "topic": "Space",
+   "heat": 1
+  },
+  {
    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "source": "The Hacker News",
@@ -120,30 +138,12 @@
    "heat": 1
   },
   {
-   "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-   "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+   "title": "Megaspeed now faces criminal charges in Singapore",
+   "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
    "source": "TechCrunch",
-   "date": "2026-12-28T16:00:00+00:00",
-   "note": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along…",
+   "date": "2026-12-28T21:24:37+00:00",
+   "note": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is…",
    "topic": "Technology",
-   "heat": 1
-  },
-  {
-   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-   "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-   "source": "NASA",
-   "date": "2026-12-28T15:25:51+00:00",
-   "note": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-   "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
-   "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
-   "source": "IEEE Spectrum",
-   "date": "2026-12-28T15:00:03+00:00",
-   "note": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain…",
-   "topic": "Health",
    "heat": 1
   }
  ]

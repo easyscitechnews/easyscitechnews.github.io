@@ -1,5 +1,167 @@
 [
  {
+  "title": "Can a word-guessing game keep AI under control?",
+  "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source": "TechCrunch",
+  "date": "2026-12-28T21:27:00+00:00",
+  "note": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "Megaspeed now faces criminal charges in Singapore",
+  "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+  "source": "TechCrunch",
+  "date": "2026-12-28T21:24:37+00:00",
+  "note": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
+  "link": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T21:20:01+00:00",
+  "note": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+  "link": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T21:00:01+00:00",
+  "note": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+  "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+  "source": "NASA",
+  "date": "2026-12-28T20:58:44+00:00",
+  "note": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+  "link": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T20:40:01+00:00",
+  "note": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+  "source": "TechCrunch",
+  "date": "2026-12-28T20:33:01+00:00",
+  "note": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed…",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "Starlink hacked: Students take full control of the satellite dish",
+  "link": "https://techxplore.com/news/2026-12-starlink-hacked-students-full-satellite.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-28T20:29:01+00:00",
+  "note": "Satellite internet has become critical infrastructure. Households, businesses, aid organizations and armed forces depend on it. Because of recent conflicts, Starlink, the network operated by SpaceX, has become…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Surveillance cameras more focused on diverse communities, study reveals",
+  "link": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T20:28:43+00:00",
+  "note": "Drive to Home Depot to pick up some paint, drop off your children at school or head across town for a doctor's appointment, and chances are your movements…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "New framework guides responsible use of generative AI in online higher education",
+  "link": "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T20:20:01+00:00",
+  "note": "Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence (AI) into online teaching and learning. The…",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "Survey results offer paths to overcoming resistance to edible insects as a sustainable food alternative",
+  "link": "https://phys.org/news/2026-12-survey-results-paths-resistance-edible.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T20:00:04+00:00",
+  "note": "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible insects…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
+  "link": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T20:00:01+00:00",
+  "note": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+  "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+  "source": "TechCrunch",
+  "date": "2026-12-28T19:41:10+00:00",
+  "note": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "New study reveals masses of both stars in HD 70510",
+  "link": "https://phys.org/news/2026-12-reveals-masses-stars-hd.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T19:40:01+00:00",
+  "note": "Stellar masses are essential for understanding how stars are structured and how they evolve. Binary systems provide valuable mass constraints, but the unknown orbital inclination often prevents astronomers…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+  "link": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T19:30:01+00:00",
+  "note": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure long…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "New bioink balances printing stability and cellular dynamics",
+  "link": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T19:20:01+00:00",
+  "note": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is that bioinks must be mechanically stable…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+  "link": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T19:10:01+00:00",
+  "note": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "How Hinge is courting an AI-wary Gen Z",
+  "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+  "source": "TechCrunch",
+  "date": "2026-12-28T19:08:14+00:00",
+  "note": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on…",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
   "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
   "link": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
   "source": "Phys.org",
@@ -598,7 +760,7 @@
   "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
   "source": "TechCrunch",
   "date": "2026-12-27T17:18:49+00:00",
-  "note": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+  "note": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.",
   "topic": "Internet and security",
   "heat": 1
  },
@@ -724,7 +886,7 @@
   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
   "source": "TechCrunch",
   "date": "2026-12-26T21:30:32+00:00",
-  "note": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five…",
+  "note": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five…",
   "topic": "Internet and security",
   "heat": 1
  },
