@@ -1,5 +1,59 @@
 [
  {
+  "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+  "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+  "source": "The Hacker News",
+  "date": "2026-12-28T05:46:55+00:00",
+  "note": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Space picture of the day: Moon Corona, Halo, and Arcs over Manitoba",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+  "source": "NASA",
+  "date": "2026-12-28T05:05:00+00:00",
+  "note": "",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Counting Down to 2027: Four",
+  "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+  "source": "NASA",
+  "date": "2026-12-28T05:01:00+00:00",
+  "note": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+  "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "source": "The Hacker News",
+  "date": "2026-12-28T04:34:56+00:00",
+  "note": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+  "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+  "source": "The Hacker News",
+  "date": "2026-12-28T04:16:20+00:00",
+  "note": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+  "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+  "source": "The Hacker News",
+  "date": "2026-12-28T03:49:24+00:00",
+  "note": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
   "source": "The Hacker News",

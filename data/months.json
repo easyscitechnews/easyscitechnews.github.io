@@ -111,12 +111,21 @@
    "heat": 2
   },
   {
-   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
    "source": "The Hacker News",
-   "date": "2026-12-28T03:04:29+00:00",
-   "note": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the…",
+   "date": "2026-12-28T05:46:55+00:00",
+   "note": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where…",
    "topic": "Internet and security",
+   "heat": 1
+  },
+  {
+   "title": "Space picture of the day: Moon Corona, Halo, and Arcs over Manitoba",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "source": "NASA",
+   "date": "2026-12-28T05:05:00+00:00",
+   "note": "",
+   "topic": "Space",
    "heat": 1
   },
   {
@@ -125,15 +134,6 @@
    "source": "TechCrunch",
    "date": "2026-12-27T22:15:00+00:00",
    "note": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "topic": "AI",
-   "heat": 1
-  },
-  {
-   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-   "source": "NASA",
-   "date": "2026-12-27T05:05:00+00:00",
-   "note": "",
    "topic": "AI",
    "heat": 1
   },
