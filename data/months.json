@@ -111,6 +111,15 @@
    "heat": 2
   },
   {
+   "title": "This invisible light could make indoor air safer",
+   "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+   "source": "MIT Technology Review",
+   "date": "2026-12-28T10:00:00+00:00",
+   "note": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture…",
+   "topic": "Health",
+   "heat": 1
+  },
+  {
    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
    "source": "The Hacker News",
@@ -134,15 +143,6 @@
    "source": "TechCrunch",
    "date": "2026-12-27T22:15:00+00:00",
    "note": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "topic": "AI",
-   "heat": 1
-  },
-  {
-   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-   "link": "https://spectrum.ieee.org/analog-ai-chips",
-   "source": "IEEE Spectrum",
-   "date": "2026-12-26T15:00:02+00:00",
-   "note": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these…",
    "topic": "AI",
    "heat": 1
   }
