@@ -1,5 +1,257 @@
 [
  {
+  "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
+  "link": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T19:00:06+00:00",
+  "note": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling into question…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+  "link": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T19:00:04+00:00",
+  "note": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Current gallium arsenide safety limits fail to protect semiconductor workers",
+  "link": "https://techxplore.com/news/2026-12-current-gallium-arsenide-safety-limits.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-28T19:00:01+00:00",
+  "note": "Gallium arsenide (GaAs) is a vital material powering modern electronics, 5G networks, solar cells and artificial intelligence technologies. Because it outperforms silicon in several key ways, global demand…",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "Color by numbers: A simple formula predicts how dyes absorb light",
+  "link": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T18:40:03+00:00",
+  "note": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Dental wear reveals new insights into the feeding behavior of Pleistocene primates in Ethiopia",
+  "link": "https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T18:40:01+00:00",
+  "note": "The Centro Nacional de Investigación sobre la Evolución Humana (CENIEH) leads an international study that provides new insights into the feeding behavior of primates during the Pleistocene through…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "A complete tRNA modification atlas reveals stress responses in yeast mitochondria",
+  "link": "https://phys.org/news/2026-12-trna-modification-atlas-reveals-stress.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T18:20:04+00:00",
+  "note": "A team led by project researcher Xiao Yao and Professor Tsutomu Suzuki at the University of Tokyo has revealed a complete map of chemical modifications in the mitochondrial…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Open global sound library captures the buzz of 53 mosquito species",
+  "link": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T18:20:01+00:00",
+  "note": "Mosquito-borne diseases place an extremely heavy burden on human and animal health. In recent years, several technologies have been developed to monitor mosquito vectors, including deep-learning-based technologies used…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+  "link": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T18:00:06+00:00",
+  "note": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Some house paints can release airborne 'forever chemicals,' small study finds",
+  "link": "https://phys.org/news/2026-12-house-airborne-chemicals-small.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T18:00:04+00:00",
+  "note": "Volatile organic compounds (VOCs) evaporate into the air from drying paint, even when it's labeled \"low VOC\" or \"zero VOC.\" Some house paints contain PFAS and other fluorinated…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Researchers visualize for the first time how essential cellular machinery recovers after stalling",
+  "link": "https://phys.org/news/2026-12-visualize-essential-cellular-machinery-recovers.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T17:40:06+00:00",
+  "note": "Researchers from the Margarita Salas Center for Biological Research (CIB-CSIC) have, for the first time, reconstructed step by step and at high resolution how an enzyme that is…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Color-coded hologram brings two-factor authentication to anti-counterfeiting",
+  "link": "https://techxplore.com/news/2026-12-coded-hologram-factor-authentication-anti.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-28T17:40:02+00:00",
+  "note": "A research team led by Professor Junsuk Rho of the Department of Mechanical Engineering, the Department of Chemical Engineering, the Department of Electrical Engineering, and the Graduate School…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "Membrane-insertable peptide: A tool for manipulating plasma membrane lipid asymmetry",
+  "link": "https://phys.org/news/2026-12-membrane-insertable-peptide-tool-plasma.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T17:20:03+00:00",
+  "note": "The eukaryotic cell membrane is not a simple, uniform double-layered structure enclosing the cell's contents. Instead, it is a highly dynamic, asymmetric structure characterized by the distinct molecular…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Open-source tool helps AI pipelines skip unnecessary processing",
+  "link": "https://techxplore.com/news/2026-12-source-tool-ai-pipelines-unnecessary.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-28T17:20:01+00:00",
+  "note": "Data pipelines involve much more than running AI models. Before data can be used, it often passes through a series of processing steps. Videos may be broken down…",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "New study reveals how reoviruses hijack host autophagy to dismantle antiviral stress granules",
+  "link": "https://phys.org/news/2026-12-reveals-reoviruses-hijack-host-autophagy.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T17:13:00+00:00",
+  "note": "Viral infections and host antiviral immunity are locked in a continuous and complex battle. How viruses deploy diverse strategies to evade host antiviral defenses is a fundamental question…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-28T17:07:57+00:00",
+  "note": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+  "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+  "source": "The Hacker News",
+  "date": "2026-12-28T17:00:39+00:00",
+  "note": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Linking imaging data of lab-grown 3D tissues with their mechanical properties",
+  "link": "https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T17:00:05+00:00",
+  "note": "Researchers at Kyushu University, Japan, have found that studies on lab-grown three-dimensional biological tissues frequently leave large amounts of imaging data unanalyzed, rarely linking structural data measurable from…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "New technology enables gut bacteria to record environmental changes in their DNA",
+  "link": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T17:00:03+00:00",
+  "note": "A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA, allowing…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "World's first fully loaded C+L-band hollow-core fiber field transmission using fully commercial equipment",
+  "link": "https://techxplore.com/news/2026-12-world-fully-cl-band-hollow.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-28T17:00:01+00:00",
+  "note": "A research team from the Department of Electrical and Electronic Engineering at The Hong Kong Polytechnic University (PolyU), in collaboration with Alibaba Cloud, China Mobile Research Institute and…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "Strange distortions in cosmic light could unmask dark matter",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-28T16:53:48+00:00",
+  "note": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+  "link": "https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T16:40:01+00:00",
+  "note": "A research team led by Associate Professor Yan Nana and Professors Guo Peng and Liu Zhongmin from the Dalian Institute of Chemical Physics (DICP) of the Chinese Academy…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+  "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+  "source": "The Hacker News",
+  "date": "2026-12-28T16:27:40+00:00",
+  "note": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
+  "link": "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T16:20:04+00:00",
+  "note": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+  "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+  "source": "The Hacker News",
+  "date": "2026-12-28T16:09:24+00:00",
+  "note": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+  "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+  "source": "The Hacker News",
+  "date": "2026-12-28T16:04:50+00:00",
+  "note": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Researchers identify protein switch in early human embryonic development",
+  "link": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
+  "source": "Phys.org",
+  "date": "2026-12-28T16:00:01+00:00",
+  "note": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+  "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+  "source": "TechCrunch",
+  "date": "2026-12-28T16:00:00+00:00",
+  "note": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+  "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+  "source": "The Hacker News",
+  "date": "2026-12-28T15:47:05+00:00",
+  "note": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
   "title": "A guessing game hints at when children's pattern predictions become more adultlike",
   "link": "https://phys.org/news/2026-12-game-hints-children-pattern-adultlike.html",
   "source": "Phys.org",
@@ -15,6 +267,24 @@
   "date": "2026-12-28T15:40:01+00:00",
   "note": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct…",
   "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+  "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+  "source": "NASA",
+  "date": "2026-12-28T15:25:51+00:00",
+  "note": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "A common mineral may hold the key to shutting down gut inflammation",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-28T15:23:23+00:00",
+  "note": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more…",
+  "topic": "Health",
   "heat": 1
  },
  {
@@ -63,6 +333,15 @@
   "heat": 1
  },
  {
+  "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-28T14:50:22+00:00",
+  "note": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
   "title": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
   "link": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html",
   "source": "Phys.org",
@@ -76,7 +355,7 @@
   "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
   "source": "TechCrunch",
   "date": "2026-12-28T14:04:00+00:00",
-  "note": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+  "note": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
   "topic": "Climate and energy",
   "heat": 1
  },
@@ -153,6 +432,15 @@
   "heat": 1
  },
  {
+  "title": "A common eye health supplement could supercharge cancer treatments",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-28T10:42:26+00:00",
+  "note": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
   "title": "This invisible light could make indoor air safer",
   "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
   "source": "MIT Technology Review",
@@ -168,6 +456,15 @@
   "date": "2026-12-28T10:00:00+00:00",
   "note": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the…",
   "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-28T09:53:23+00:00",
+  "note": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features…",
+  "topic": "Science",
   "heat": 1
  },
  {
@@ -231,6 +528,15 @@
   "date": "2026-12-28T03:04:29+00:00",
   "note": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the…",
   "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-28T01:38:02+00:00",
+  "note": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears…",
+  "topic": "Technology",
   "heat": 1
  },
  {
@@ -2921,7 +3227,7 @@
   "source": "ScienceDaily",
   "date": "2026-12-18T00:41:36+00:00",
   "note": "Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the…",
-  "topic": "Science",
+  "topic": "Health",
   "heat": 1
  },
  {
