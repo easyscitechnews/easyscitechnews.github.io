@@ -111,6 +111,15 @@
    "heat": 2
   },
   {
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T03:04:29+00:00",
+   "note": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the…",
+   "topic": "Internet and security",
+   "heat": 1
+  },
+  {
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
    "source": "TechCrunch",
@@ -135,15 +144,6 @@
    "date": "2026-12-26T15:00:02+00:00",
    "note": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these…",
    "topic": "AI",
-   "heat": 1
-  },
-  {
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-   "source": "The Hacker News",
-   "date": "2026-12-26T08:47:44+00:00",
-   "note": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of…",
-   "topic": "Internet and security",
    "heat": 1
   }
  ]
