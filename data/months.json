@@ -111,39 +111,39 @@
    "heat": 2
   },
   {
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "source": "NASA",
+   "date": "2026-12-28T15:13:01+00:00",
+   "note": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its…",
+   "topic": "Space",
+   "heat": 1
+  },
+  {
+   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
+   "source": "IEEE Spectrum",
+   "date": "2026-12-28T15:00:03+00:00",
+   "note": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain…",
+   "topic": "Health",
+   "heat": 1
+  },
+  {
+   "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+   "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "date": "2026-12-28T15:00:00+00:00",
+   "note": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with…",
+   "topic": "Internet and security",
+   "heat": 1
+  },
+  {
    "title": "This invisible light could make indoor air safer",
    "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
    "source": "MIT Technology Review",
    "date": "2026-12-28T10:00:00+00:00",
    "note": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture…",
    "topic": "Health",
-   "heat": 1
-  },
-  {
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-28T05:46:55+00:00",
-   "note": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where…",
-   "topic": "Internet and security",
-   "heat": 1
-  },
-  {
-   "title": "Space picture of the day: Moon Corona, Halo, and Arcs over Manitoba",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-   "source": "NASA",
-   "date": "2026-12-28T05:05:00+00:00",
-   "note": "",
-   "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "source": "TechCrunch",
-   "date": "2026-12-27T22:15:00+00:00",
-   "note": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "topic": "AI",
    "heat": 1
   }
  ]
