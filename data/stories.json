@@ -1,5 +1,113 @@
 [
  {
+  "title": "Alien rings could be brighter than their own planets",
+  "link": "https://phys.org/news/2026-12-alien-brighter-planets.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T13:00:06+00:00",
+  "note": "NASA's Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, particularly the search for exoplanet biosignatures, are providing researchers…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Floating plastic may be a breeding trap for some wildlife, lake experiment reveals",
+  "link": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T13:00:01+00:00",
+  "note": "Plastic waste is rapidly accumulating in many lakes, rivers, seas and oceans worldwide. Despite the efforts of some governments, clearing this debris or reversing its effects on aquatic…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Fine-tuned mixing turns nickel-coated carbon fibers into a heat source and EMI shield",
+  "link": "https://techxplore.com/news/2026-12-fine-tuned-nickel-coated-carbon.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-29T12:50:01+00:00",
+  "note": "Electromagnetic interference (EMI) can lead to malfunctions in internal components of communication systems and critical electrical components in modern mobility platforms, including sensors in autonomous vehicles. Meanwhile, driving…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+  "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+  "source": "The Hacker News",
+  "date": "2026-12-29T12:46:39+00:00",
+  "note": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Study reveals JcmiR156's role in regulating plant architecture and seed yield in 'promising biodiesel feedstock'",
+  "link": "https://phys.org/news/2026-12-reveals-jcmir156-role-architecture-seed.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T12:40:04+00:00",
+  "note": "Jatropha curcas is a monoecious, woody perennial plant in the Euphorbiaceae family. It has potential as an energy crop, but excessive vegetative growth, few inflorescences and a low…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+  "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+  "source": "The Hacker News",
+  "date": "2026-12-29T12:31:15+00:00",
+  "note": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Survey highlights how loneliness varies across groups of college students",
+  "link": "https://phys.org/news/2026-12-survey-highlights-loneliness-varies-groups.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T12:20:03+00:00",
+  "note": "Loneliness has been linked to various physical and mental health problems. The World Health Organization (WHO) estimates that around 16% of the global population experiences loneliness. The Department…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "A Defensive Framework to Mitigate Agentic Attacks",
+  "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+  "source": "The Hacker News",
+  "date": "2026-12-29T12:15:11+00:00",
+  "note": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+  "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+  "source": "The Hacker News",
+  "date": "2026-12-29T12:03:05+00:00",
+  "note": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "A common language for children of concern",
+  "link": "https://phys.org/news/2026-12-common-language-children.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T12:00:01+00:00",
+  "note": "It takes a village to raise a child, but does everyone in that village speak the same language? Different professionals may spot different signs that a child needs…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Layered superconductor withstands extreme magnetic fields",
+  "link": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T11:40:01+00:00",
+  "note": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly advantageous for the development of…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Rewritable defects point to unconventional information storage in liquid crystals",
+  "link": "https://techxplore.com/news/2026-12-rewritable-defects-unconventional-storage-liquid.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-29T11:39:13+00:00",
+  "note": "A defect often sounds like something to eliminate. But in this liquid crystal system, an international team including researchers from Hiroshima University's International Institute for Sustainability with Knotted…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
   "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
   "link": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
   "source": "Phys.org",
@@ -15,6 +123,24 @@
   "date": "2026-12-29T10:00:01+00:00",
   "note": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa…",
   "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "How will we know when we’ve found life beyond Earth?",
+  "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+  "source": "MIT Technology Review",
+  "date": "2026-12-29T10:00:00+00:00",
+  "note": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "Four predictions for cybersecurity in 2027",
+  "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+  "source": "MIT Technology Review",
+  "date": "2026-12-29T10:00:00+00:00",
+  "note": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government…",
+  "topic": "Internet and security",
   "heat": 1
  },
  {

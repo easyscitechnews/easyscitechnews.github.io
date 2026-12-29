@@ -111,12 +111,21 @@
    "heat": 2
   },
   {
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
    "source": "The Hacker News",
-   "date": "2026-12-29T07:50:25+00:00",
-   "note": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score…",
+   "date": "2026-12-29T12:46:39+00:00",
+   "note": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs…",
    "topic": "Internet and security",
+   "heat": 1
+  },
+  {
+   "title": "How will we know when we’ve found life beyond Earth?",
+   "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+   "source": "MIT Technology Review",
+   "date": "2026-12-29T10:00:00+00:00",
+   "note": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from…",
+   "topic": "Technology",
    "heat": 1
   },
   {
@@ -135,15 +144,6 @@
    "date": "2026-12-28T22:30:28+00:00",
    "note": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
    "topic": "AI",
-   "heat": 1
-  },
-  {
-   "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
-   "link": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
-   "source": "Phys.org",
-   "date": "2026-12-29T10:00:03+00:00",
-   "note": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have developed a new method that…",
-   "topic": "Health",
    "heat": 1
   }
  ]
