@@ -111,6 +111,24 @@
    "heat": 2
   },
   {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch",
+   "date": "2026-12-29T15:45:00+00:00",
+   "note": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their…",
+   "topic": "AI",
+   "heat": 1
+  },
+  {
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "source": "NASA",
+   "date": "2026-12-29T15:23:02+00:00",
+   "note": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star…",
+   "topic": "Space",
+   "heat": 1
+  },
+  {
    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
    "source": "The Hacker News",
@@ -126,24 +144,6 @@
    "date": "2026-12-29T10:00:00+00:00",
    "note": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from…",
    "topic": "Technology",
-   "heat": 1
-  },
-  {
-   "title": "Space picture of the day: The Rings and Moons of Uranus",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-   "source": "NASA",
-   "date": "2026-12-29T05:05:00+00:00",
-   "note": "",
-   "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-   "source": "TechCrunch",
-   "date": "2026-12-28T22:30:28+00:00",
-   "note": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-   "topic": "AI",
    "heat": 1
   }
  ]
