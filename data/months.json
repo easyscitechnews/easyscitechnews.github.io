@@ -111,6 +111,15 @@
    "heat": 2
   },
   {
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T04:18:04+00:00",
+   "note": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day…",
+   "topic": "Internet and security",
+   "heat": 1
+  },
+  {
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
    "source": "TechCrunch",
@@ -129,21 +138,12 @@
    "heat": 1
   },
   {
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
    "source": "The Hacker News",
-   "date": "2026-12-28T17:00:39+00:00",
-   "note": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for…",
+   "date": "2026-12-29T04:07:44+00:00",
+   "note": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach…",
    "topic": "Internet and security",
-   "heat": 1
-  },
-  {
-   "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
-   "link": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
-   "source": "Phys.org",
-   "date": "2026-12-28T23:40:01+00:00",
-   "note": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from…",
-   "topic": "Science",
    "heat": 1
   }
  ]
