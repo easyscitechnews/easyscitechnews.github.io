@@ -1,5 +1,32 @@
 [
  {
+  "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
+  "link": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T10:00:03+00:00",
+  "note": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have developed a new method that…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide",
+  "link": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T10:00:01+00:00",
+  "note": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+  "source": "The Hacker News",
+  "date": "2026-12-29T07:50:25+00:00",
+  "note": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
   "title": "Space picture of the day: The Rings and Moons of Uranus",
   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
   "source": "NASA",
@@ -414,7 +441,7 @@
   "heat": 1
  },
  {
-  "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+  "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
   "source": "The Hacker News",
   "date": "2026-12-28T17:00:39+00:00",
@@ -472,7 +499,7 @@
   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
   "source": "The Hacker News",
   "date": "2026-12-28T16:27:40+00:00",
-  "note": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim…",
+  "note": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity…",
   "topic": "Internet and security",
   "heat": 1
  },

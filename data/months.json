@@ -111,21 +111,21 @@
    "heat": 2
   },
   {
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T07:50:25+00:00",
+   "note": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score…",
+   "topic": "Internet and security",
+   "heat": 1
+  },
+  {
    "title": "Space picture of the day: The Rings and Moons of Uranus",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
    "source": "NASA",
    "date": "2026-12-29T05:05:00+00:00",
    "note": "",
    "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T04:18:04+00:00",
-   "note": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day…",
-   "topic": "Internet and security",
    "heat": 1
   },
   {
@@ -138,12 +138,12 @@
    "heat": 1
   },
   {
-   "title": "Counting Down to 2027: Three",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-   "source": "NASA",
-   "date": "2026-12-29T05:00:00+00:00",
-   "note": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-   "topic": "Space",
+   "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
+   "link": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
+   "source": "Phys.org",
+   "date": "2026-12-29T10:00:03+00:00",
+   "note": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have developed a new method that…",
+   "topic": "Health",
    "heat": 1
   }
  ]
