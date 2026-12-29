@@ -111,6 +111,15 @@
    "heat": 2
   },
   {
+   "title": "Space picture of the day: The Rings and Moons of Uranus",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "source": "NASA",
+   "date": "2026-12-29T05:05:00+00:00",
+   "note": "",
+   "topic": "Space",
+   "heat": 1
+  },
+  {
    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
    "source": "The Hacker News",
@@ -129,21 +138,12 @@
    "heat": 1
   },
   {
-   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "title": "Counting Down to 2027: Three",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
    "source": "NASA",
-   "date": "2026-12-28T20:58:44+00:00",
-   "note": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration…",
+   "date": "2026-12-29T05:00:00+00:00",
+   "note": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
    "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T04:07:44+00:00",
-   "note": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach…",
-   "topic": "Internet and security",
    "heat": 1
   }
  ]
