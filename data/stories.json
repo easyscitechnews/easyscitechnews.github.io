@@ -1,5 +1,149 @@
 [
  {
+  "title": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
+  "link": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T18:40:01+00:00",
+  "note": "The 20-meter telescope at Onsala Space Observatory in Sweden played a key role in proving that Earth's tectonic plates are in motion. Forty years ago, a U.S.–Swedish research…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Gold electrodes stretch to triple their original length with barely any change in resistance",
+  "link": "https://techxplore.com/news/2026-12-gold-electrodes-triple-length-resistance.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-29T18:00:05+00:00",
+  "note": "Could an electronic device attached to organs that repeatedly expand and contract, such as the heart and bladder, detect abnormal signals and deliver therapeutic stimulation only when needed?…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
+  "link": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T17:00:03+00:00",
+  "note": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU)…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-29T16:28:00+00:00",
+  "note": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
+  "link": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T16:20:04+00:00",
+  "note": "Commercial aviation is altering the chemistry of the lower stratosphere in ways that could have implications for climate and the ozone layer. A new study drawing on a…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Why do we ignore the people right in front of us to look at our phones?",
+  "link": "https://phys.org/news/2026-12-people-front.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T16:20:02+00:00",
+  "note": "Have you ever picked up your phone, started scrolling and then realized you can't quite remember why you reached for it? With time away from work over the…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Why nuclear startups are supersizing their small modular reactors",
+  "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+  "source": "TechCrunch",
+  "date": "2026-12-29T16:17:00+00:00",
+  "note": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+  "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "source": "The Hacker News",
+  "date": "2026-12-29T16:11:48+00:00",
+  "note": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+  "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+  "source": "The Hacker News",
+  "date": "2026-12-29T16:11:45+00:00",
+  "note": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+  "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+  "source": "The Hacker News",
+  "date": "2026-12-29T16:07:53+00:00",
+  "note": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+  "source": "TechCrunch",
+  "date": "2026-12-29T16:05:00+00:00",
+  "note": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+  "link": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T16:00:10+00:00",
+  "note": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "A 150-km high-speed quantum chip network to counter cybersecurity threats posed by AI and quantum computing",
+  "link": "https://techxplore.com/news/2026-12-km-high-quantum-chip-network.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-29T16:00:03+00:00",
+  "note": "As artificial intelligence (AI) and quantum computing technologies advance rapidly, conventional encryption systems are facing growing security challenges worldwide. Countries are accelerating their transition toward post-quantum cybersecurity and…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "AI model spots maize leaf diseases and pests from field photos",
+  "link": "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T16:00:01+00:00",
+  "note": "Maize leaves often show disease as small streaks and spots that look alike, and insect pests can be hard to see against the plant. Researchers at Qassim University…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+  "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+  "source": "TechCrunch",
+  "date": "2026-12-29T16:00:00+00:00",
+  "note": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-29T15:52:13+00:00",
+  "note": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
   "title": "AI will get cheaper to use, and pricier to build, in 2027",
   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
   "source": "TechCrunch",
@@ -54,11 +198,29 @@
   "heat": 1
  },
  {
+  "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-29T15:02:37+00:00",
+  "note": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
   "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
   "link": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
   "source": "Phys.org",
   "date": "2026-12-29T15:00:06+00:00",
   "note": "Using routine satellite navigation data to investigate the changes in the Earth's upper atmosphere is a promising approach to improve space-weather monitoring, report researchers from Science Tokyo. The…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Who Gets the Moon’s Radio Spectrum?",
+  "link": "https://spectrum.ieee.org/moon-radio-spectrum",
+  "source": "IEEE Spectrum",
+  "date": "2026-12-29T15:00:03+00:00",
+  "note": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth…",
   "topic": "Space",
   "heat": 1
  },
@@ -234,6 +396,15 @@
   "heat": 1
  },
  {
+  "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-29T12:31:37+00:00",
+  "note": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
   "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
   "source": "The Hacker News",
@@ -333,11 +504,47 @@
   "heat": 1
  },
  {
+  "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-29T09:46:34+00:00",
+  "note": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-29T08:02:30+00:00",
+  "note": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission. Nearly 65% of…",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
   "source": "The Hacker News",
   "date": "2026-12-29T07:50:25+00:00",
   "note": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-29T06:46:46+00:00",
+  "note": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-29T06:13:07+00:00",
+  "note": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the…",
   "topic": "Internet and security",
   "heat": 1
  },
@@ -4496,7 +4703,7 @@
   "source": "ScienceDaily",
   "date": "2026-12-14T04:16:38+00:00",
   "note": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite…",
-  "topic": "Science",
+  "topic": "Technology",
   "heat": 1
  },
  {

@@ -111,12 +111,21 @@
    "heat": 2
   },
   {
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "title": "Why nuclear startups are supersizing their small modular reactors",
+   "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
    "source": "TechCrunch",
-   "date": "2026-12-29T15:45:00+00:00",
-   "note": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their…",
-   "topic": "AI",
+   "date": "2026-12-29T16:17:00+00:00",
+   "note": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional…",
+   "topic": "Climate and energy",
+   "heat": 1
+  },
+  {
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T16:11:48+00:00",
+   "note": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and…",
+   "topic": "Internet and security",
    "heat": 1
   },
   {
@@ -129,21 +138,12 @@
    "heat": 1
   },
   {
-   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T12:46:39+00:00",
-   "note": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs…",
-   "topic": "Internet and security",
-   "heat": 1
-  },
-  {
-   "title": "How will we know when we’ve found life beyond Earth?",
-   "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-   "source": "MIT Technology Review",
-   "date": "2026-12-29T10:00:00+00:00",
-   "note": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from…",
-   "topic": "Technology",
+   "title": "Who Gets the Moon’s Radio Spectrum?",
+   "link": "https://spectrum.ieee.org/moon-radio-spectrum",
+   "source": "IEEE Spectrum",
+   "date": "2026-12-29T15:00:03+00:00",
+   "note": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth…",
+   "topic": "Space",
    "heat": 1
   }
  ]
