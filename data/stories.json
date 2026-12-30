@@ -1,5 +1,50 @@
 [
  {
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "source": "TechCrunch",
+  "date": "2026-12-30T00:02:26+00:00",
+  "note": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "New AI method turns rock scans into 3D models with less manual work",
+  "link": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+  "source": "Phys.org",
+  "date": "2026-12-29T23:40:04+00:00",
+  "note": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to…",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "source": "TechCrunch",
+  "date": "2026-12-29T23:23:56+00:00",
+  "note": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-29T23:18:10+00:00",
+  "note": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses…",
+  "topic": "Science",
+  "heat": 2
+ },
+ {
+  "title": "The “impossible” LED breakthrough that could change everything",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-29T23:07:29+00:00",
+  "note": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
   "title": "Climate warming reshapes soil organic carbon composition, global study finds",
   "link": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
   "source": "Phys.org",
@@ -9,11 +54,20 @@
   "heat": 1
  },
  {
+  "title": "NASA Awards Program Analysis, Support Services Contract",
+  "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+  "source": "NASA",
+  "date": "2026-12-29T21:05:59+00:00",
+  "note": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
   "source": "TechCrunch",
   "date": "2026-12-29T20:15:00+00:00",
-  "note": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four…",
+  "note": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four…",
   "topic": "AI",
   "heat": 1
  },
@@ -33,6 +87,15 @@
   "date": "2026-12-29T19:44:30+00:00",
   "note": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the…",
   "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Teen Mentors Open the Door to STEM Research",
+  "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
+  "source": "IEEE Spectrum",
+  "date": "2026-12-29T19:00:03+00:00",
+  "note": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT…",
+  "topic": "Technology",
   "heat": 1
  },
  {
@@ -1248,7 +1311,7 @@
   "date": "2026-12-28T12:00:01+00:00",
   "note": "Ahead of the 2027 return of HBO's popular post-apocalyptic drama, a study of the real-world fungus that inspired the show's zombifying infection has revealed that it causes ant…",
   "topic": "Science",
-  "heat": 1
+  "heat": 2
  },
  {
   "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",

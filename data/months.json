@@ -75,6 +75,15 @@
  ],
  "2026-12": [
   {
+   "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+   "source": "ScienceDaily",
+   "date": "2026-12-29T23:18:10+00:00",
+   "note": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses…",
+   "topic": "Science",
+   "heat": 2
+  },
+  {
    "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
    "link": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
    "source": "Phys.org",
@@ -102,48 +111,39 @@
    "heat": 2
   },
   {
-   "title": "NASA reveals stunning first images from its revolutionary Roman Space Telescope",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm",
-   "source": "ScienceDaily",
-   "date": "2026-12-11T02:51:34+00:00",
-   "note": "NASA’s Roman Space Telescope has unveiled its first spectacular cosmic images, capturing hundreds of millions of stars, sprawling stellar nurseries, and the ghostly remnants of ancient galaxy mergers…",
+   "title": "First images from Roman space telescope unveiled",
+   "link": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+   "source": "ESA",
+   "date": "2026-12-08T08:00:00+00:00",
+   "note": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will…",
    "topic": "Space",
    "heat": 2
   },
   {
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
    "source": "TechCrunch",
-   "date": "2026-12-29T20:15:00+00:00",
-   "note": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four…",
+   "date": "2026-12-30T00:02:26+00:00",
+   "note": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
    "topic": "AI",
    "heat": 1
   },
   {
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T16:11:48+00:00",
-   "note": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and…",
-   "topic": "Internet and security",
-   "heat": 1
-  },
-  {
-   "title": "Dramatic, Colorful Scene in Orion A",
-   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
    "source": "NASA",
-   "date": "2026-12-29T15:23:02+00:00",
-   "note": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star…",
+   "date": "2026-12-29T21:05:59+00:00",
+   "note": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders…",
    "topic": "Space",
    "heat": 1
   },
   {
-   "title": "Who Gets the Moon’s Radio Spectrum?",
-   "link": "https://spectrum.ieee.org/moon-radio-spectrum",
+   "title": "Teen Mentors Open the Door to STEM Research",
+   "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
    "source": "IEEE Spectrum",
-   "date": "2026-12-29T15:00:03+00:00",
-   "note": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth…",
-   "topic": "Space",
+   "date": "2026-12-29T19:00:03+00:00",
+   "note": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT…",
+   "topic": "Technology",
    "heat": 1
   }
  ]
