@@ -75,6 +75,15 @@
  ],
  "2026-12": [
   {
+   "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+   "link": "https://techxplore.com/news/2026-12-hacker-stole-gemini-ai-code.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-30T10:40:00+00:00",
+   "note": "An unidentified hacker accessed and copied the code from two of Google's AI models, known as Gemini 4 Hydrogen and Carbon, in a cloud-based \"testing environment,\" the tech…",
+   "topic": "AI",
+   "heat": 2
+  },
+  {
    "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
    "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
    "source": "ScienceDaily",
@@ -102,15 +111,6 @@
    "heat": 2
   },
   {
-   "title": "Engineers use AI to reduce wear and tear in green hydrogen production",
-   "link": "https://techxplore.com/news/2026-12-ai-green-hydrogen-production.html",
-   "source": "Tech Xplore",
-   "date": "2026-12-22T20:20:04+00:00",
-   "note": "Hydrogen made from clean electricity could help decarbonize high-emissions sectors like transportation, steelmaking and fertilizer production.",
-   "topic": "AI",
-   "heat": 2
-  },
-  {
    "title": "First images from Roman space telescope unveiled",
    "link": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
    "source": "ESA",
@@ -120,30 +120,30 @@
    "heat": 2
   },
   {
-   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "title": "Engineers use AI to reduce wear and tear in green hydrogen production",
+   "link": "https://techxplore.com/news/2026-12-ai-green-hydrogen-production.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-22T20:20:04+00:00",
+   "note": "Hydrogen made from clean electricity could help decarbonize high-emissions sectors like transportation, steelmaking and fertilizer production.",
+   "topic": "AI",
+   "heat": 2
+  },
+  {
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
    "source": "The Hacker News",
-   "date": "2026-12-30T07:57:59+00:00",
-   "note": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones…",
+   "date": "2026-12-30T11:42:48+00:00",
+   "note": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from…",
    "topic": "Internet and security",
    "heat": 1
   },
   {
-   "title": "Space picture of the day: Geminids Above the Road to a New Year",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-   "source": "NASA",
-   "date": "2026-12-30T05:05:00+00:00",
-   "note": "",
-   "topic": "AI",
-   "heat": 1
-  },
-  {
-   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "source": "TechCrunch",
-   "date": "2026-12-30T00:02:26+00:00",
-   "note": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-   "topic": "AI",
+   "title": "Job titles of the future: Neural implant trainer",
+   "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+   "source": "MIT Technology Review",
+   "date": "2026-12-30T10:00:00+00:00",
+   "note": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly…",
+   "topic": "Climate and energy",
    "heat": 1
   }
  ]
