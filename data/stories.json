@@ -1,5 +1,14 @@
 [
  {
+  "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+  "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+  "source": "The Hacker News",
+  "date": "2026-12-30T07:57:59+00:00",
+  "note": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
   "source": "The Hacker News",
