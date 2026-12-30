@@ -129,21 +129,21 @@
    "heat": 2
   },
   {
-   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-   "source": "The Hacker News",
-   "date": "2026-12-30T11:42:48+00:00",
-   "note": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from…",
-   "topic": "Internet and security",
+   "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+   "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+   "source": "TechCrunch",
+   "date": "2026-12-30T15:43:18+00:00",
+   "note": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+   "topic": "Technology",
    "heat": 1
   },
   {
-   "title": "Job titles of the future: Neural implant trainer",
-   "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-   "source": "MIT Technology Review",
-   "date": "2026-12-30T10:00:00+00:00",
-   "note": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly…",
-   "topic": "Climate and energy",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T15:18:58+00:00",
+   "note": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place…",
+   "topic": "Internet and security",
    "heat": 1
   }
  ]
