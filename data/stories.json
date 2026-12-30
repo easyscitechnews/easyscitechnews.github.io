@@ -1,5 +1,95 @@
 [
  {
+  "title": "Is Kalshi stacked against the little guy?",
+  "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+  "source": "TechCrunch",
+  "date": "2026-12-30T18:49:46+00:00",
+  "note": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "A simple model could explain why some plant roots grow in waves",
+  "link": "https://phys.org/news/2026-12-simple-roots.html",
+  "source": "Phys.org",
+  "date": "2026-12-30T18:20:01+00:00",
+  "note": "As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Getting energy from the perfect 2D maze",
+  "link": "https://techxplore.com/news/2026-12-energy-2d-maze.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-30T17:40:02+00:00",
+  "note": "Geometry plays a tremendous role in every area of life, from medicine to industry. The same applies to the energy sector, including energy storage devices. Understanding the geometry…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "The worst hacks, breaches, and cyberattacks of 2026",
+  "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+  "source": "TechCrunch",
+  "date": "2026-12-30T17:05:00+00:00",
+  "note": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+  "link": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+  "source": "Phys.org",
+  "date": "2026-12-30T17:00:01+00:00",
+  "note": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Geothermal promises to start reshaping the grid in 2027",
+  "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+  "source": "TechCrunch",
+  "date": "2026-12-30T16:45:00+00:00",
+  "note": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Snowy Chicago",
+  "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+  "source": "NASA",
+  "date": "2026-12-30T16:33:12+00:00",
+  "note": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "How fights over mates may have given walruses their tusks",
+  "link": "https://phys.org/news/2026-12-walruses-tusks.html",
+  "source": "Phys.org",
+  "date": "2026-12-30T16:20:01+00:00",
+  "note": "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-30T16:10:10+00:00",
+  "note": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "Life on Mars could be hiding just millimeters beneath the surface",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-30T15:49:22+00:00",
+  "note": ", drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
   "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
   "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
   "source": "TechCrunch",
@@ -24,6 +114,15 @@
   "date": "2026-12-30T15:27:00+00:00",
   "note": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
   "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-30T15:20:12+00:00",
+  "note": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and…",
+  "topic": "Technology",
   "heat": 1
  },
  {
@@ -60,6 +159,15 @@
   "date": "2026-12-30T15:07:26+00:00",
   "note": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The…",
   "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "11 Engineering Milestones to Expect in 2027",
+  "link": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+  "source": "IEEE Spectrum",
+  "date": "2026-12-30T15:00:03+00:00",
+  "note": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass…",
+  "topic": "Climate and energy",
   "heat": 1
  },
  {
@@ -117,6 +225,15 @@
   "heat": 1
  },
  {
+  "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-30T14:13:57+00:00",
+  "note": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
   "title": "Researchers find smaller soil aggregates hold more microbial biomass but less necromass carbon",
   "link": "https://phys.org/news/2026-12-smaller-soil-aggregates-microbial-biomass.html",
   "source": "Phys.org",
@@ -132,6 +249,15 @@
   "date": "2026-12-30T13:51:35+00:00",
   "note": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a…",
   "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-30T13:40:21+00:00",
+  "note": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract…",
+  "topic": "Health",
   "heat": 1
  },
  {
@@ -186,6 +312,15 @@
   "date": "2026-12-30T13:00:01+00:00",
   "note": "In January 1913, a clerk at the Madras Port Trust sent a letter to Cambridge. Enclosed were pages of extraordinary mathematical formulas, many without proofs. Their recipient, G…",
   "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-30T12:56:44+00:00",
+  "note": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got…",
+  "topic": "Health",
   "heat": 1
  },
  {
@@ -285,6 +420,15 @@
   "date": "2026-12-30T11:40:01+00:00",
   "note": "All around the residents of the town of Alberdi in southern Paraguay, the river waters are rising, threatening to cut them off entirely. While some are heeding the…",
   "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "How low should your blood pressure go? Researchers make the case for going lower",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-30T11:38:12+00:00",
+  "note": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers…",
+  "topic": "Health",
   "heat": 1
  },
  {
