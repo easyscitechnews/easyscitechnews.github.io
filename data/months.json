@@ -120,6 +120,15 @@
    "heat": 2
   },
   {
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T02:38:42+00:00",
+   "note": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last…",
+   "topic": "Internet and security",
+   "heat": 1
+  },
+  {
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
    "source": "TechCrunch",
@@ -135,15 +144,6 @@
    "date": "2026-12-29T21:05:59+00:00",
    "note": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders…",
    "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "Teen Mentors Open the Door to STEM Research",
-   "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
-   "source": "IEEE Spectrum",
-   "date": "2026-12-29T19:00:03+00:00",
-   "note": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT…",
-   "topic": "Technology",
    "heat": 1
   }
  ]
