@@ -1,5 +1,32 @@
 [
  {
+  "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+  "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+  "source": "The Hacker News",
+  "date": "2026-12-31T08:51:31+00:00",
+  "note": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+  "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+  "source": "The Hacker News",
+  "date": "2026-12-31T08:48:35+00:00",
+  "note": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+  "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+  "source": "The Hacker News",
+  "date": "2026-12-31T08:34:19+00:00",
+  "note": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
   "title": "Space picture of the day: A Year of Launches",
   "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
   "source": "NASA",

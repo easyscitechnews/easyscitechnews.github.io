@@ -129,21 +129,21 @@
    "heat": 2
   },
   {
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T08:51:31+00:00",
+   "note": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully…",
+   "topic": "Internet and security",
+   "heat": 1
+  },
+  {
    "title": "Space picture of the day: A Year of Launches",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
    "source": "NASA",
    "date": "2026-12-31T05:05:00+00:00",
    "note": "",
    "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-   "source": "The Hacker News",
-   "date": "2026-12-31T02:17:50+00:00",
-   "note": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital…",
-   "topic": "Internet and security",
    "heat": 1
   }
  ]
