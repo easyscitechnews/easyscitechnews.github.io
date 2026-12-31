@@ -1,5 +1,59 @@
 [
  {
+  "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+  "link": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+  "source": "Phys.org",
+  "date": "2026-12-31T12:20:01+00:00",
+  "note": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Snapchat unveils settlement with US states in youth addiction suit",
+  "link": "https://techxplore.com/news/2026-12-snapchat-unveils-settlement-states-youth.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-31T12:00:01+00:00",
+  "note": "Snapchat on Wednesday became the latest social media company to strike an agreement with U.S. states to settle a youth addiction suit, imposing time limits for users younger…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+  "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+  "source": "The Hacker News",
+  "date": "2026-12-31T11:54:01+00:00",
+  "note": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Anthropic CEO says hack prevented, days after Google code stolen",
+  "link": "https://techxplore.com/news/2026-12-anthropic-ceo-hack-days-google.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-31T11:20:02+00:00",
+  "note": "Anthropic CEO Dario Amodei said Wednesday that the company had blocked an attempted hack of its systems, just one day after Google disclosed that code from two of…",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "Australian supermarket chain expects to resume online services in January after cyberattacks",
+  "link": "https://techxplore.com/news/2026-12-australian-supermarket-chain-resume-online.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-31T11:11:08+00:00",
+  "note": "Australia's largest supermarket chain, Woolworths Group, announced Thursday it expected to resume online shopping and delivery services in January following cyberattacks that had reduced sales by 1 billion…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "How Copenhagen charts a path forward for clean shipping",
+  "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+  "source": "MIT Technology Review",
+  "date": "2026-12-31T10:00:00+00:00",
+  "note": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
   "source": "The Hacker News",
