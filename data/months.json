@@ -129,21 +129,21 @@
    "heat": 2
   },
   {
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T02:17:50+00:00",
+   "note": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital…",
+   "topic": "Internet and security",
+   "heat": 1
+  },
+  {
    "title": "2026 NASA Engineering & Safety Center Honor Awards",
    "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
    "source": "NASA",
    "date": "2026-12-30T20:20:27+00:00",
    "note": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In…",
    "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "Is Kalshi stacked against the little guy?",
-   "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-   "source": "TechCrunch",
-   "date": "2026-12-30T18:49:46+00:00",
-   "note": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-   "topic": "Technology",
    "heat": 1
   }
  ]
