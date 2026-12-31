@@ -129,21 +129,21 @@
    "heat": 2
   },
   {
-   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
    "source": "The Hacker News",
-   "date": "2026-12-31T11:54:01+00:00",
-   "note": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last…",
+   "date": "2026-12-31T15:17:26+00:00",
+   "note": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the…",
    "topic": "Internet and security",
    "heat": 1
   },
   {
-   "title": "How Copenhagen charts a path forward for clean shipping",
-   "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-   "source": "MIT Technology Review",
-   "date": "2026-12-31T10:00:00+00:00",
-   "note": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian…",
-   "topic": "Climate and energy",
+   "title": "Here’s to a Year of Innovating Interestingly",
+   "link": "https://spectrum.ieee.org/weird-times-in-tech",
+   "source": "IEEE Spectrum",
+   "date": "2026-12-31T14:00:03+00:00",
+   "note": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total…",
+   "topic": "Technology",
    "heat": 1
   }
  ]

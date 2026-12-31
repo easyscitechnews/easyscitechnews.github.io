@@ -1,5 +1,41 @@
 [
  {
+  "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+  "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+  "source": "The Hacker News",
+  "date": "2026-12-31T15:17:26+00:00",
+  "note": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+  "link": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+  "source": "Phys.org",
+  "date": "2026-12-31T14:40:01+00:00",
+  "note": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Here’s to a Year of Innovating Interestingly",
+  "link": "https://spectrum.ieee.org/weird-times-in-tech",
+  "source": "IEEE Spectrum",
+  "date": "2026-12-31T14:00:03+00:00",
+  "note": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+  "link": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+  "source": "Phys.org",
+  "date": "2026-12-31T13:20:02+00:00",
+  "note": "When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny \"fingers\" with narrow, liquid-filled…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
   "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
   "link": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
   "source": "Phys.org",
