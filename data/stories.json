@@ -1,5 +1,149 @@
 [
  {
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "source": "TechCrunch",
+  "date": "2026-12-31T18:30:00+00:00",
+  "note": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+  "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+  "source": "TechCrunch",
+  "date": "2026-12-31T18:13:23+00:00",
+  "note": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
+  "title": "Turning plants into efficient biofactories",
+  "link": "https://phys.org/news/2026-12-efficient-biofactories.html",
+  "source": "Phys.org",
+  "date": "2026-12-31T18:00:01+00:00",
+  "note": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "California storms force Rose Parade delay as worst yet to come",
+  "link": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+  "source": "Phys.org",
+  "date": "2026-12-31T17:40:01+00:00",
+  "note": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+  "link": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+  "source": "Phys.org",
+  "date": "2026-12-31T17:20:03+00:00",
+  "note": "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-31T17:11:49+00:00",
+  "note": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The discovery raises troubling questions…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+  "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+  "source": "NASA",
+  "date": "2026-12-31T17:00:05+00:00",
+  "note": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Musk downplays use of Anthropic's AI to train Grok",
+  "link": "https://techxplore.com/news/2026-12-musk-downplays-anthropic-ai-grok.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-31T17:00:04+00:00",
+  "note": "Elon Musk on Wednesday downplayed SpaceX's unauthorized use of artificial intelligence from rival developer Anthropic, which makes Claude, to train its own AI assistant Grok, after a New…",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "We got a copy of a scammer's computer drive. This is what it revealed",
+  "link": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+  "source": "Tech Xplore",
+  "date": "2026-12-31T16:47:20+00:00",
+  "note": "A Chinese man fled a scam compound in Cambodia with the help of ChatGPT and took the internal storage drive from his work computer with him. He gave…",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "A cry of anger can sound like fear from one culture to another",
+  "link": "https://phys.org/news/2026-12-cry-anger-culture.html",
+  "source": "Phys.org",
+  "date": "2026-12-31T16:40:01+00:00",
+  "note": "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+  "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+  "source": "TechCrunch",
+  "date": "2026-12-31T16:10:00+00:00",
+  "note": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+  "link": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+  "source": "Phys.org",
+  "date": "2026-12-31T16:00:01+00:00",
+  "note": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
+  "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+  "link": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+  "source": "MIT News",
+  "date": "2026-12-31T16:00:00+00:00",
+  "note": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+  "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+  "source": "TechCrunch",
+  "date": "2026-12-31T16:00:00+00:00",
+  "note": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+  "topic": "AI",
+  "heat": 1
+ },
+ {
+  "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-31T15:38:52+00:00",
+  "note": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Artemis III SLS Short Stack Rolls Out",
+  "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+  "source": "NASA",
+  "date": "2026-12-31T15:38:20+00:00",
+  "note": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
   "source": "The Hacker News",
@@ -9,12 +153,30 @@
   "heat": 1
  },
  {
+  "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-31T14:48:01+00:00",
+  "note": "A mysterious snake-like amphibian that spends most of its life underground has been identified as a new species in Brazil. Scientists discovered that the creature had been hiding…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
   "title": "Experiment finds first evidence of solar neutrino absorption on argon",
   "link": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
   "source": "Phys.org",
   "date": "2026-12-31T14:40:01+00:00",
   "note": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos…",
   "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-31T14:14:30+00:00",
+  "note": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare…",
+  "topic": "Health",
   "heat": 1
  },
  {
@@ -81,12 +243,30 @@
   "heat": 1
  },
  {
+  "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-31T10:27:35+00:00",
+  "note": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
   "title": "How Copenhagen charts a path forward for clean shipping",
   "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
   "source": "MIT Technology Review",
   "date": "2026-12-31T10:00:00+00:00",
   "note": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian…",
   "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-31T09:07:41+00:00",
+  "note": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and…",
+  "topic": "Science",
   "heat": 1
  },
  {
@@ -117,6 +297,24 @@
   "heat": 1
  },
  {
+  "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-31T07:19:32+00:00",
+  "note": "Powerful ultraviolet radiation from young stars may explain why the James Webb Space Telescope has discovered so many unexpectedly bright galaxies in the early universe. The radiation generates…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "Scientists solve a 40-year mystery behind the molecular machine that keeps deadly parasites alive",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212075354.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-31T06:33:56+00:00",
+  "note": "Scientists have uncovered the inner workings of a gigantic molecular machine that dangerous parasites depend on to survive, solving a nearly 40-year-old mystery. Its unique features could allow…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
   "title": "Space picture of the day: A Year of Launches",
   "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
   "source": "NASA",
@@ -132,6 +330,15 @@
   "date": "2026-12-31T05:00:00+00:00",
   "note": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
   "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+  "source": "ScienceDaily",
+  "date": "2026-12-31T04:05:50+00:00",
+  "note": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for…",
+  "topic": "Health",
   "heat": 1
  },
  {
@@ -5423,7 +5630,7 @@
   "source": "ScienceDaily",
   "date": "2026-12-15T02:53:57+00:00",
   "note": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the…",
-  "topic": "Science",
+  "topic": "Technology",
   "heat": 1
  },
  {

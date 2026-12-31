@@ -129,21 +129,21 @@
    "heat": 2
   },
   {
-   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-31T15:17:26+00:00",
-   "note": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the…",
-   "topic": "Internet and security",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch",
+   "date": "2026-12-31T18:30:00+00:00",
+   "note": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "topic": "AI",
    "heat": 1
   },
   {
-   "title": "Here’s to a Year of Innovating Interestingly",
-   "link": "https://spectrum.ieee.org/weird-times-in-tech",
-   "source": "IEEE Spectrum",
-   "date": "2026-12-31T14:00:03+00:00",
-   "note": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total…",
-   "topic": "Technology",
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "source": "NASA",
+   "date": "2026-12-31T17:00:05+00:00",
+   "note": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full…",
+   "topic": "Space",
    "heat": 1
   }
  ]
