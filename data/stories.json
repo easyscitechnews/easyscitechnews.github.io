@@ -1,5 +1,32 @@
 [
  {
+  "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+  "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+  "source": "The Hacker News",
+  "date": "2027-01-01T11:30:00+00:00",
+  "note": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+  "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+  "source": "The Hacker News",
+  "date": "2027-01-01T11:20:28+00:00",
+  "note": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+  "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+  "source": "The Hacker News",
+  "date": "2027-01-01T10:32:44+00:00",
+  "note": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
   "source": "The Hacker News",
@@ -7133,15 +7160,6 @@
   "source": "ESA",
   "date": "2026-11-18T10:00:00+00:00",
   "note": "Even Mars’s more modest volcanoes demand attention. This month’s snapshot from ESA’s Mars Express spotlights Tharsis Tholus, a fascinating peak with an eventful past.",
-  "topic": "Space",
-  "heat": 1
- },
- {
-  "title": "Prodex at 40: advancing European space science",
-  "link": "https://www.esa.int/articles/prodex-at-40-advancing-european-space-science",
-  "source": "ESA",
-  "date": "2026-11-17T12:03:28+00:00",
-  "note": "For forty years, Prodex, the European Space Agency’s Programme for the Development of Scientific Experiments, has turned the scientific ambitions of its Participating States into instruments and experiments…",
   "topic": "Space",
   "heat": 1
  }
