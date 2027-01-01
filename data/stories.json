@@ -1,5 +1,50 @@
 [
  {
+  "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+  "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "source": "The Hacker News",
+  "date": "2027-01-01T07:02:29+00:00",
+  "note": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+  "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+  "source": "The Hacker News",
+  "date": "2027-01-01T06:54:38+00:00",
+  "note": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+  "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+  "source": "The Hacker News",
+  "date": "2027-01-01T05:47:13+00:00",
+  "note": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+  "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+  "source": "NASA",
+  "date": "2027-01-01T05:05:00+00:00",
+  "note": "",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "2027 and Still Counting",
+  "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+  "source": "NASA",
+  "date": "2027-01-01T05:00:00+00:00",
+  "note": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
   "link": "https://www.nasa.gov/news-release/nasa/",
   "source": "NASA",
