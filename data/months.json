@@ -149,21 +149,30 @@
  ],
  "2027-01": [
   {
+   "title": "Meta to pay Texas $150 million over Cambridge Analytica scandal",
+   "link": "https://techxplore.com/news/2027-01-meta-pay-texas-million-cambridge.html",
+   "source": "Tech Xplore",
+   "date": "2027-01-01T20:25:51+00:00",
+   "note": "Meta on Thursday agreed to pay Texas $150 million to settle claims related to the Cambridge Analytica scandal, according to a court document reviewed by AFP on Thursday.",
+   "topic": "Internet and security",
+   "heat": 1
+  },
+  {
+   "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+   "link": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+   "source": "Phys.org",
+   "date": "2027-01-01T19:00:06+00:00",
+   "note": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be…",
+   "topic": "Science",
+   "heat": 1
+  },
+  {
    "title": "How to regain control of your feed if you’re sticking with social media",
    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
    "source": "TechCrunch",
    "date": "2027-01-01T18:00:00+00:00",
    "note": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps…",
    "topic": "AI",
-   "heat": 1
-  },
-  {
-   "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
-   "link": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
-   "source": "Phys.org",
-   "date": "2027-01-01T17:20:01+00:00",
-   "note": "In 2008, fossil collector Klaus Weiß was surveying the dredged sediments of the Churchill Dock in Antwerp, Belgium, when he came across an unusual bone: the large neck…",
-   "topic": "Science",
    "heat": 1
   },
   {
@@ -194,30 +203,21 @@
    "heat": 1
   },
   {
+   "title": "New imaging technology spots genes that shape soybean roots",
+   "link": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+   "source": "Phys.org",
+   "date": "2027-01-01T19:00:04+00:00",
+   "note": "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods…",
+   "topic": "Health",
+   "heat": 1
+  },
+  {
    "title": "SPACs are back, and robot makers are lining up to use them",
    "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
    "source": "TechCrunch",
    "date": "2027-01-01T17:00:00+00:00",
    "note": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
    "topic": "Technology",
-   "heat": 1
-  },
-  {
-   "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
-   "link": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
-   "source": "Phys.org",
-   "date": "2027-01-01T15:00:01+00:00",
-   "note": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400…",
-   "topic": "Science",
-   "heat": 1
-  },
-  {
-   "title": "Avoiding these three risk factors could mean living 13 more years without dementia",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
-   "source": "ScienceDaily",
-   "date": "2027-01-01T14:34:43+00:00",
-   "note": "People who avoided three major risk factors in midlife (high blood pressure, diabetes, and smoking) lived nearly 13 years longer without dementia than those with all three. The…",
-   "topic": "Health",
    "heat": 1
   }
  ]
