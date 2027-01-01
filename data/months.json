@@ -149,6 +149,24 @@
  ],
  "2027-01": [
   {
+   "title": "A natural compound in green tea may help build muscle and fight fat",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
+   "source": "ScienceDaily",
+   "date": "2027-01-01T15:05:26+00:00",
+   "note": "Scientists have discovered that a powerful compound in green tea may activate a hidden gut-brain signaling pathway that regulates metabolism, appetite, and muscle growth. Animal experiments suggest this…",
+   "topic": "Health",
+   "heat": 1
+  },
+  {
+   "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+   "link": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+   "source": "Phys.org",
+   "date": "2027-01-01T15:00:01+00:00",
+   "note": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400…",
+   "topic": "Science",
+   "heat": 1
+  },
+  {
    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
    "source": "The Hacker News",
@@ -176,47 +194,29 @@
    "heat": 1
   },
   {
+   "title": "Avoiding these three risk factors could mean living 13 more years without dementia",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+   "source": "ScienceDaily",
+   "date": "2027-01-01T14:34:43+00:00",
+   "note": "People who avoided three major risk factors in midlife (high blood pressure, diabetes, and smoking) lived nearly 13 years longer without dementia than those with all three. The…",
+   "topic": "Health",
+   "heat": 1
+  },
+  {
+   "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+   "link": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+   "source": "Phys.org",
+   "date": "2027-01-01T13:20:01+00:00",
+   "note": "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and…",
+   "topic": "Science",
+   "heat": 1
+  },
+  {
    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
    "source": "The Hacker News",
    "date": "2027-01-01T11:20:28+00:00",
    "note": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous…",
-   "topic": "Internet and security",
-   "heat": 1
-  },
-  {
-   "title": "2027 and Still Counting",
-   "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
-   "source": "NASA",
-   "date": "2027-01-01T05:00:00+00:00",
-   "note": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
-   "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-   "source": "The Hacker News",
-   "date": "2027-01-01T10:32:44+00:00",
-   "note": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module…",
-   "topic": "Internet and security",
-   "heat": 1
-  },
-  {
-   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
-   "link": "https://www.nasa.gov/news-release/nasa/",
-   "source": "NASA",
-   "date": "2027-01-01T03:02:03+00:00",
-   "note": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for…",
-   "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-   "source": "The Hacker News",
-   "date": "2027-01-01T07:02:29+00:00",
-   "note": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to…",
    "topic": "Internet and security",
    "heat": 1
   }
