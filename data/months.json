@@ -149,6 +149,33 @@
  ],
  "2027-01": [
   {
+   "title": "Atom-scale maps reveal how electrons pair up in a superconductor",
+   "link": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+   "source": "Phys.org",
+   "date": "2027-01-02T15:40:01+00:00",
+   "note": "An ordinary power cable loses some of the electricity it carries as heat. Superconductors carry current without that loss because their electrons move in pairs, but they work…",
+   "topic": "Science",
+   "heat": 1
+  },
+  {
+   "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+   "source": "ScienceDaily",
+   "date": "2027-01-02T15:37:19+00:00",
+   "note": "Scientists have discovered an estimated 27 million tons of nanoplastics in the North Atlantic Ocean, potentially solving one of the biggest mysteries surrounding global plastic pollution. These nearly…",
+   "topic": "Climate and energy",
+   "heat": 1
+  },
+  {
+   "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+   "link": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
+   "source": "IEEE Spectrum",
+   "date": "2027-01-02T13:00:02+00:00",
+   "note": "The week of his 96th birthday he fell in the unfamiliar hallway of his new wife’s home. From his sunlit bed, he told me about the Able Mouse…",
+   "topic": "Technology",
+   "heat": 1
+  },
+  {
    "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
    "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
    "source": "The Hacker News",
@@ -167,30 +194,12 @@
    "heat": 1
   },
   {
-   "title": "A natural molecule could help you lose weight without losing the joy of eating",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
-   "source": "ScienceDaily",
-   "date": "2027-01-02T01:02:57+00:00",
-   "note": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy. A naturally occurring peptide called BRP3…",
-   "topic": "Health",
-   "heat": 1
-  },
-  {
    "title": "Meta to pay Texas $150 million over Cambridge Analytica scandal",
    "link": "https://techxplore.com/news/2027-01-meta-pay-texas-million-cambridge.html",
    "source": "Tech Xplore",
    "date": "2027-01-01T20:25:51+00:00",
    "note": "Meta on Thursday agreed to pay Texas $150 million to settle claims related to the Cambridge Analytica scandal, according to a court document reviewed by AFP on Thursday.",
    "topic": "Internet and security",
-   "heat": 1
-  },
-  {
-   "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
-   "link": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
-   "source": "Phys.org",
-   "date": "2027-01-01T19:00:06+00:00",
-   "note": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be…",
-   "topic": "Science",
    "heat": 1
   },
   {
@@ -203,21 +212,12 @@
    "heat": 1
   },
   {
-   "title": "The Trillion-Dollar Dead Heat in R&D Spending",
-   "link": "https://spectrum.ieee.org/rd-spending",
-   "source": "IEEE Spectrum",
-   "date": "2027-01-01T14:00:02+00:00",
-   "note": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are…",
-   "topic": "Technology",
-   "heat": 1
-  },
-  {
-   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
-   "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
-   "source": "The Hacker News",
-   "date": "2027-01-02T12:25:16+00:00",
-   "note": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages…",
-   "topic": "Internet and security",
+   "title": "A 4.1-billion-year-old meteorite reveals a time when Mars was more like Earth",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+   "source": "ScienceDaily",
+   "date": "2027-01-02T14:41:40+00:00",
+   "note": "A rare 4.1-billion-year-old meteorite offers an unprecedented window into a warmer, wetter, and potentially habitable Mars. Its unusual chemical signatures reveal evidence of ancient water activity, providing valuable…",
+   "topic": "Space",
    "heat": 1
   }
  ]

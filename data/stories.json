@@ -1,5 +1,50 @@
 [
  {
+  "title": "Atom-scale maps reveal how electrons pair up in a superconductor",
+  "link": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+  "source": "Phys.org",
+  "date": "2027-01-02T15:40:01+00:00",
+  "note": "An ordinary power cable loses some of the electricity it carries as heat. Superconductors carry current without that loss because their electrons move in pairs, but they work…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+  "source": "ScienceDaily",
+  "date": "2027-01-02T15:37:19+00:00",
+  "note": "Scientists have discovered an estimated 27 million tons of nanoplastics in the North Atlantic Ocean, potentially solving one of the biggest mysteries surrounding global plastic pollution. These nearly…",
+  "topic": "Climate and energy",
+  "heat": 1
+ },
+ {
+  "title": "A 4.1-billion-year-old meteorite reveals a time when Mars was more like Earth",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+  "source": "ScienceDaily",
+  "date": "2027-01-02T14:41:40+00:00",
+  "note": "A rare 4.1-billion-year-old meteorite offers an unprecedented window into a warmer, wetter, and potentially habitable Mars. Its unusual chemical signatures reveal evidence of ancient water activity, providing valuable…",
+  "topic": "Space",
+  "heat": 1
+ },
+ {
+  "title": "This tiny mouse lives where scientists thought mammals couldn’t survive",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215010448.htm",
+  "source": "ScienceDaily",
+  "date": "2027-01-02T13:00:09+00:00",
+  "note": "A tiny mouse living at astonishing elevations in the Andes is rewriting what scientists thought possible for mammalian life. Despite freezing temperatures, dangerously low oxygen levels, and scarce…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+  "link": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
+  "source": "IEEE Spectrum",
+  "date": "2027-01-02T13:00:02+00:00",
+  "note": "The week of his 96th birthday he fell in the unfamiliar hallway of his new wife’s home. From his sunlit bed, he told me about the Able Mouse…",
+  "topic": "Technology",
+  "heat": 1
+ },
+ {
   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
   "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
   "source": "The Hacker News",
@@ -27,6 +72,24 @@
   "heat": 1
  },
  {
+  "title": "Scientists may have cracked the mystery of a volcanic giant beneath the Pacific",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215225741.htm",
+  "source": "ScienceDaily",
+  "date": "2027-01-02T11:52:34+00:00",
+  "note": "Scientists may have cracked the mystery of how Earth's largest oceanic plateau formed beneath the Pacific Ocean. Their findings suggest that an unusual combination of intense heat and…",
+  "topic": "Science",
+  "heat": 1
+ },
+ {
+  "title": "A radical new Alzheimer’s drug could restore memory by reprogramming brain cells",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215225747.htm",
+  "source": "ScienceDaily",
+  "date": "2027-01-02T10:13:10+00:00",
+  "note": "Scientists have developed an experimental Alzheimer’s drug that reprograms gene activity in brain cells, reducing harmful protein buildup while restoring memory and cognitive function in animal models. The…",
+  "topic": "Health",
+  "heat": 1
+ },
+ {
   "title": "Space picture of the day: Galaxies in Space",
   "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
   "source": "NASA",
@@ -40,7 +103,7 @@
   "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
   "source": "The Hacker News",
   "date": "2027-01-02T01:52:58+00:00",
-  "note": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new…",
+  "note": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new…",
   "topic": "Internet and security",
   "heat": 1
  },
@@ -3830,7 +3893,7 @@
   "source": "ScienceDaily",
   "date": "2026-12-24T08:13:03+00:00",
   "note": "Scientists have developed a clever laser-based technique that creates microscopic whirlpools to rotate cells and other tiny objects without physical contact. The breakthrough could dramatically improve 3D microscopy…",
-  "topic": "Science",
+  "topic": "Technology",
   "heat": 1
  },
  {
