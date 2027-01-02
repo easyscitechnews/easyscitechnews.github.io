@@ -149,21 +149,21 @@
  ],
  "2027-01": [
   {
+   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "source": "The Hacker News",
+   "date": "2027-01-02T12:30:52+00:00",
+   "note": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its…",
+   "topic": "Internet and security",
+   "heat": 1
+  },
+  {
    "title": "Space picture of the day: Galaxies in Space",
    "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
    "source": "NASA",
    "date": "2027-01-02T05:05:00+00:00",
    "note": "",
    "topic": "Space",
-   "heat": 1
-  },
-  {
-   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-   "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
-   "source": "The Hacker News",
-   "date": "2027-01-02T01:52:58+00:00",
-   "note": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new…",
-   "topic": "Internet and security",
    "heat": 1
   },
   {
@@ -212,12 +212,12 @@
    "heat": 1
   },
   {
-   "title": "New imaging technology spots genes that shape soybean roots",
-   "link": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
-   "source": "Phys.org",
-   "date": "2027-01-01T19:00:04+00:00",
-   "note": "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods…",
-   "topic": "Health",
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "source": "The Hacker News",
+   "date": "2027-01-02T12:25:16+00:00",
+   "note": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages…",
+   "topic": "Internet and security",
    "heat": 1
   }
  ]

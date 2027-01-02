@@ -1,5 +1,32 @@
 [
  {
+  "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+  "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+  "source": "The Hacker News",
+  "date": "2027-01-02T12:30:52+00:00",
+  "note": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+  "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+  "source": "The Hacker News",
+  "date": "2027-01-02T12:25:16+00:00",
+  "note": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
+  "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+  "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+  "source": "The Hacker News",
+  "date": "2027-01-02T12:00:38+00:00",
+  "note": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in…",
+  "topic": "Internet and security",
+  "heat": 1
+ },
+ {
   "title": "Space picture of the day: Galaxies in Space",
   "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
   "source": "NASA",
@@ -184,7 +211,7 @@
   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
   "source": "The Hacker News",
   "date": "2027-01-01T07:02:29+00:00",
-  "note": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to…",
+  "note": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins…",
   "topic": "Internet and security",
   "heat": 1
  },
@@ -7304,15 +7331,6 @@
   "source": "ESA",
   "date": "2026-11-18T23:00:00+00:00",
   "note": "ESA Member States have selected Plasma Observatory as the agency’s next medium-class mission. Its seven coordinated spacecraft will track how the Sun’s energy moves through Earth’s magnetic shield…",
-  "topic": "Space",
-  "heat": 1
- },
- {
-  "title": "In the shadow of volcanic giants",
-  "link": "https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants",
-  "source": "ESA",
-  "date": "2026-11-18T10:00:00+00:00",
-  "note": "Even Mars’s more modest volcanoes demand attention. This month’s snapshot from ESA’s Mars Express spotlights Tharsis Tholus, a fascinating peak with an eventful past.",
   "topic": "Space",
   "heat": 1
  }
